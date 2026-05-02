@@ -1,74 +1,92 @@
-# Iaê! Eu sou o Vitor Galvão 👍🏾 
+<div align="center">
 
-### Estatísticas 📊
-<div class="stats-cards" align="center">
-  <a href="https://github.com/Vapg2015">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vapg2015&show_icons=true&theme=radical&include_all_commits=true&count_private=true&locale=pt-br&hide_border=true&rank_icon=github"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vapg2015&layout=compact&langs_count=7&theme=radical&locale=pt-br&hide_border=true"/>
-  </a>
-</div>
-    
-<div class="dev-langs" style="display: inline_block" align="center"><br>
-  <h4>Experiências</h4>
-  <img align="center" alt="Vitor-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Vitor-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Vitor-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Vitor-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Vitor-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Vitor-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-</div>
-  
----
+# 👋 Hi, I'm Vitor Galvão
 
-
-
-### Alguns Repos 📌
-
-<div class="repos" align="center">
-  <a href="https://github.com/Vapg2015/dev-links">
-  <img height="105em" src="https://github-readme-stats.vercel.app/api/pin/?username=Vapg2015&repo=dev-links&theme=radical&hide_border=true"/>
-    
-  <a href="https://github.com/Vapg2015/doctorcare">
-  <img height="105em" src="https://github-readme-stats.vercel.app/api/pin/?username=Vapg2015&repo=doctorcare&theme=radical&hide_border=true"/>
-    
-  <a href="https://github.com/Vapg2015/curso-dev-fullstack">
-  <img height="105em" src="https://github-readme-stats.vercel.app/api/pin/?username=Vapg2015&repo=curso-dev-fullstack&theme=radical&hide_border=true"/>
-</div>
-
----
-
-### Mídias 📱
- 
-<div class="social-links" align="center"> 
-  <a href="https://instagram.com/vitor.galvao1" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/vgalvao" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href = "mailto:v.pgalvao1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<!--   <a href="https://www.youtube.com/channel/UC_-uuuZbY0AAt9CViNzvc-Q" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a> -->
-<!--  	<a href="https://www.twitch.tv/Vapg2015i" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a> -->
-<!--  <a href="https://discord.gg/wagxzStdcR" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>  -->
+### 🚀 Frontend Developer | React & TypeScript
 
 </div>
 
 ---
 
-### Snake 🐍
-  
-<div class="snake-game" align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="github contribution grid snake animation"
-      src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-    />
-  </picture>
+## 🧠 About Me
+
+I'm a **Frontend Developer** based in **Minas Gerais, Brazil**, with a degree in **Information Systems** and professional experience in large corporate environments.
+
+I specialize in building **modern, responsive web applications** using **React, TypeScript, and JavaScript**, focusing on clean UI, performance, and integration with REST APIs.
+
+I also have experience with **Node.js, Python, and SQL**, working on backend development, automation, and data analysis.
+
+Currently pursuing a **Postgraduate degree in Full Stack Development**, continuously evolving as a software engineer.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 💻 **Languages**
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,typescript,python" />
 </div>
 
+### ⚙️ **Frameworks & Tools**
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,bootstrap,git" />
+</div>
 
+### 🗄️ **Databases**
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</div>
 
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🎬 **Movies API – REST API**
+> REST API for managing a movie catalog with CRUD operations.
+
+- ⚙️ **Tech**: Node.js, Fastify, Knex.js, Vitest
+- 🧪 Automated testing and structured backend architecture
+- 🔗 Repo: https://github.com/Vapg2015/api-filmes-pos
+
+---
+
+### 📱 **Pokédex – Web Application**
+> Responsive web app consuming an external Pokémon API.
+
+- ⚙️ **Tech**: HTML, CSS, Bootstrap, JavaScript
+- 🎨 Component-based architecture and responsive UI
+- 🔗 Repo: https://github.com/Vapg2015/padroes_web_pos_puc_minas2
+
+---
+
+## 🎓 Education
+
+- 🎓 Information Systems — PUC Minas  
+- 📚 Postgraduate in Full Stack Development — PUC Minas *(in progress)*  
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
+
+---
+
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: https://www.linkedin.com/in/vgalvao  
+- 🌐 Portfolio: https://vitorgalvao.vercel.app  
+
+---
+
+<div align="center">
+
+💡 *"Always building, always learning."*
+
+</div>
