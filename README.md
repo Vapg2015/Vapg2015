@@ -37,6 +37,7 @@ Currently pursuing a **Postgraduate degree in Full Stack Development**, continuo
 ### 🗄️ **Databases**
 <div align="center">
   <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="50px" />
 </div>
 
 </div>
