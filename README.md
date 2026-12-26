@@ -91,9 +91,9 @@ Sustainment and evolution of MV PEP and MV SOUL in a high-availability hospital 
 
 ## 🚀 Selected projects
 
+- **[ETL Operational KPIs](https://github.com/Vapg2015/etl-operational-kpis)** — end-to-end ETL pipeline with data-quality validation, analytical SQL and a Streamlit KPI dashboard over synthetic operational data. `Python` • `Pandas` • `SQL` • `Streamlit` • `SQLite`
 - **[Movies API](https://github.com/Vapg2015/api-filmes-pos)** — REST API with relational persistence, CRUD endpoints, and automated tests. `Node.js` • `Fastify` • `Knex.js` • `SQL` • `Vitest` — [Live](https://api-filmes-pos.onrender.com/)
 - **[Professional Portfolio](https://vitorgalvao.vercel.app)** — bilingual (PT/EN) portfolio presenting data and systems projects, professional impact, and technical architecture. `React` • `TypeScript` • `Vite` • `Vitest` • `Vercel`
-- **[Termo Battle](https://termo-battle.onrender.com/)** — real-time multiplayer full-stack web application in production.
 
 ---
 
