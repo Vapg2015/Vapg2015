@@ -64,7 +64,10 @@ Sustainment and evolution of MV PEP and MV SOUL in a high-availability hospital 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=oracle,python,pandas,postgres,nodejs,git,github,linux&theme=light" alt="Oracle, Python, Pandas, PostgreSQL, Node.js, Git, GitHub and Linux" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle" />
+<img src="https://skillicons.dev/icons?i=py&theme=light" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+<img src="https://skillicons.dev/icons?i=postgres,nodejs,git,github,linux&theme=light" alt="PostgreSQL, Node.js, Git, GitHub and Linux" />
 
 ![SQL](https://img.shields.io/badge/SQL-333645?style=for-the-badge)
 ![Oracle PL/SQL](https://img.shields.io/badge/Oracle%20PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
